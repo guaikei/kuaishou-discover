@@ -6,6 +6,11 @@ name: kuaishou-discover
 description: "快手发现数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手发现数据｜内容发现·博主发现·评论发现·按需取回"
+display_name_en: "Kuaishou Discover"
+description_zh: "快手发现数据所需的公开数据（只读）：关键词搜索按 --keyword 发现视频（标题、发布时间、点赞、评论、收藏与 user.id、user.user_id、user.name 等作者字段）；博主作品命令按主页链接或纯数字 user_id 发现博主内容，用于竞品监控、对标账号与 KOL 筛选；评论返回评论文本与 author_id、author_name、author_area 等评论者字段，支撑评论舆情分析。输出结构化 JSON，为内容发现、爆款选题与趋势洞察提供数据源，按需取回、不自动更新。不登录快手账号、不发布、不点赞、不评论。按量 Token 单次最多 10000 条，包月搜索 ≤30、作品 ≤50、评论 ≤60，超限返回 PLAN_LIMIT（退出码 1，勿同参重试；可降 --limit 或升级套餐，须用户同意后再跑）。支持排序、时间与时长筛选，可选 --save / GUAIKEI_ENABLE_LOG=1 日志留底，适配营销报告与内容策划。仅抓取公开数据，需配置 GUAIKEI_API_TOKEN，Windows/Linux/MacOS 均可运行。"
+description_en: "Read-only Kuaishou discovery data: keyword video search takes --keyword and discovers posts (titles, publish time, likes, comments, favorites and author fields user.id, user.user_id, user.name); creator-posts discovers a creator content by profile URL or numeric user_id for competitor monitoring, benchmark accounts and KOL screening; comments returns comment text plus author_id, author_name and author_area for sentiment analysis. All output is structured JSON for content discovery, viral topics and trend insight, fetched on demand, never auto-updated. No Kuaishou login, posting, liking or commenting. Pay-per-use up to 10000 rows per call; monthly plan limits search to 30, posts to 50 and comments to 60, returning PLAN_LIMIT when exceeded (exit code 1; lower --limit or upgrade the plan only with user consent). Sorting, time and duration filters supported; optional --save / GUAIKEI_ENABLE_LOG=1 logging. Public data only, requires GUAIKEI_API_TOKEN, runs on Windows, Linux and macOS."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
